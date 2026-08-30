@@ -1,0 +1,47 @@
+#include<bits/stdc++.h>
+using namespace std;
+bool sochan(int n)
+{
+	if(n%2==0)
+	return 1;
+	else
+	return 0;
+}
+bool songuyento(int n)
+{
+	if(n<2)
+	return 0;
+	for(int i = 2;i<n;i++)
+	{
+		if(n%i==0)
+		return 0;
+	}
+	return 1;
+}
+bool namnhuan(int nam)
+{
+	if(nam%400==0||(nam%4==0&&nam%100!=0))
+	return 1;
+	else
+	return 0;
+}
+int main()
+{
+	int n,nam;
+	cin>>n>>nam;
+    if(sochan(n))
+    cout<<"co"<<endl;
+    else
+    cout<<"ko"<<endl;
+    if(songuyento(n))
+    cout<<"co"<<endl;
+    else
+    cout<<"ko"<<endl;
+    if(namnhuan(nam))
+    cout<<"co"<<endl;
+    else
+    cout<<"ko"<<endl;
+}
+
+
+
