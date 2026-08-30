@@ -1,0 +1,32 @@
+#include<bits/stdc++.h>
+using namespace std;
+const double Pi = 3.14159;
+double chuvihcn(int rong,int dai)
+{
+	return (rong+dai)*2;
+}
+double dientichhcn(int rong,int dai)
+{
+	return rong*dai;
+}
+double dientichhinhtron(int r)
+{
+	return r*r*3.14;
+}
+double chuvihinhtron(int r)
+{
+	return 2*3.14*r;
+}
+int main()
+{
+int rong;
+int dai;
+int r;
+cin>>rong>>dai>>r;
+cout<<fixed<<setprecision(2);
+cout<<chuvihcn(rong,dai)<<endl;
+cout<<dientichhcn(rong,dai)<<endl;
+cout<<dientichhinhtron(r)<<endl;
+cout<<chuvihinhtron(r);
+}
+
